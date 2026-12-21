@@ -6,7 +6,8 @@
 
 **hướng dẫn: vào thế giới bấm F9 chờ đợi thường là rất ngắn**
 
-*lưu ý : phải chạy admin và file này không chứa scmod nên vào `survivalcraft.exe` *
+*lưu ý : phải chạy admin và file này không chứa scmod nên vào `survivalcraft.exe`*
 
+vị trí nằm C:\SC2World\World SC2
 
 
