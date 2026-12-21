@@ -1,4 +1,4 @@
-# Survivalcraft-2-World-Export
+# Survivalcraft-2 World Export to Obj
 
 <img src="sc2world.png" alt="SC2world" width="600">   
 
